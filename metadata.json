@@ -1,0 +1,6 @@
+{
+  "name": "Suno Messenger",
+  "description": "Professional social networking and messaging application with chat, reels, stories, calling, and secure admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
